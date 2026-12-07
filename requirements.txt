@@ -1,0 +1,6 @@
+# Dependensi runtime TUI
+textual>=8.2,<9
+rich>=14
+
+# Dependensi pengujian
+pytest>=8
